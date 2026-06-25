@@ -1,7 +1,8 @@
 # Introduction to GitHub
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
-This is for testing
+This is for testing.
+I'm a new Github learner.
 Hey elhamef!
 
 Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
